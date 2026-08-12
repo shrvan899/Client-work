@@ -1,0 +1,131 @@
+import { GalleryItem, ReviewItem } from '../types';
+
+export const RESTAURANT_INFO = {
+  name: "Maya Multicuisine",
+  tagline: "A Symphony of Serenity and Style",
+  subTagline: "Where Every Meal Tells a Story — Multi-Cuisine Fine Dining in Lalpur",
+  phone: "09835120266",
+  phoneDisplay: "+91 98351 20266",
+  whatsappPhone: "919835120266",
+  email: "reservations@mayamulticuisine.com",
+  address: "Opposite Peace Road, near S.G Exotica Apartment, Lalpur, Jharkhand 834001",
+  landmark: "Near S.G Exotica Apartment & Opposite Peace Road",
+  city: "Lalpur, Jharkhand",
+  hours: "12:00 PM – 11:30 PM (Open All Days)",
+  cuisines: ["North Indian", "Pan Asian", "Continental", "Signature Fusion", "Artisan Mocktails & Desserts"],
+  instagramUrl: "https://www.instagram.com/maya_multicuisine/",
+  facebookUrl: "https://www.facebook.com/profile.php?id=61591260486726",
+  googleMapsUrl: "https://maps.google.com/?q=Maya+Multicuisine+Lalpur+Ranchi",
+  embedMapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3662.361498184589!2d85.3341!3d23.3745!2m3!1f0!1f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4e1f7481f13b1%3A0x6291a13e54019a7!2sLalpur%2C%20Ranchi%2C%20Jharkhand!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
+  logoUrl: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=200&q=80",
+  videoBgUrl: "https://res.cloudinary.com/llesntbe/video/upload/Convert_image_to_video_1080p_202608102346.mp4",
+  videoBgFallback: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80",
+};
+
+export const GALLERY_ITEMS: GalleryItem[] = [
+  {
+    id: "gal-1",
+    title: "Grand Dining Hall with Warm Arch Lighting",
+    category: "interior",
+    image: "https://res.cloudinary.com/llesntbe/image/upload/2026-07-04.jpg",
+    caption: "Spacious luxury seating featuring ambient LED wall arches and gold chandeliers.",
+  },
+  {
+    id: "gal-2",
+    title: "Crispy Chicken Sushi & Chef Preparation",
+    category: "dishes",
+    image: "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1000&q=80",
+    videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-hands-of-a-chef-decorating-a-plate-41481-large.mp4",
+    caption: "Crispy on the outside, tender within — prepared live with artisanal Japanese garnishes.",
+  },
+  {
+    id: "gal-3",
+    title: "Virgin Strawberry Daiquiri & Mixology",
+    category: "drinks",
+    image: "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=1000&q=80",
+    videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-bartender-preparing-a-cocktail-41527-large.mp4",
+    caption: "Handcrafted cocktail with a festive rainbow sprinkle rim and fresh rosemary.",
+  },
+  {
+    id: "gal-4",
+    title: "Artisan Fluted Pink Bar Counter",
+    category: "interior",
+    image: "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=1000&q=80",
+    videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-bartender-pouring-a-drink-into-a-glass-41529-large.mp4",
+    caption: "Crafted for the connoisseur of finer spaces — illuminated bar shelves and bespoke glassware.",
+  },
+  {
+    id: "gal-5",
+    title: "Tandoori Kebab Sampler & Live Flame Grill",
+    category: "dishes",
+    image: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1000&q=80",
+    videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-chef-preparing-a-dish-in-a-restaurant-41480-large.mp4",
+    caption: "Sizzling Paneer Tikka, Hara Bhara Kebabs, and Tandoori Stuffed Mushrooms with mint chutney.",
+  },
+  {
+    id: "gal-6",
+    title: "Smoke Bubble Signature Cocktail",
+    category: "drinks",
+    image: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1000&q=80",
+    videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-pouring-a-fresh-drink-in-a-glass-41530-large.mp4",
+    caption: "Dramatic cloud-infused aromatic bubble presentation served over wooden coaster.",
+  },
+  {
+    id: "gal-7",
+    title: "Exterior Facade & Skylight Glass Canopy",
+    category: "facade",
+    image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80",
+    videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-interior-of-a-luxurious-restaurant-42777-large.mp4",
+    caption: "Modern glass roof entrance with hanging rattan lanterns in Lalpur.",
+  },
+  {
+    id: "gal-8",
+    title: "Wood Fired Pizza Baking",
+    category: "dishes",
+    image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=80",
+    videoUrl: "https://assets.mixkit.co/videos/preview/mixkit-hands-of-a-chef-decorating-a-plate-41481-large.mp4",
+    caption: "Fusion pizza loaded with smoky tandoori chicken, mozzarella, black olives and fresh herbs.",
+  },
+  {
+    id: "gal-9",
+    title: "Private Arch Dining Booths",
+    category: "interior",
+    image: "https://res.cloudinary.com/llesntbe/image/upload/unnamed_5.webp",
+    caption: "Cozy recessed arches with plush sage green armchairs designed for intimate family dinners.",
+  }
+];
+
+export const REVIEWS: ReviewItem[] = [
+  {
+    id: "rev-1",
+    author: "Rahul Sharma",
+    rating: 5,
+    timeAgo: "2 weeks ago",
+    text: "Maya Multicuisine is hands down the best fine-dining restaurant right now! The interior arch lighting and music create an unforgettable vibe. The Malai Cheesy Truffle Broccoli and Gochujang Chicken Bao were absolute perfection.",
+    favoriteDish: "Malai Cheesy Truffle Broccoli",
+  },
+  {
+    id: "rev-2",
+    author: "Ananya Roy",
+    rating: 5,
+    timeAgo: "1 month ago",
+    text: "Celebrated my anniversary here in Lalpur. The staff service was exceptionally courteous. We ordered the Crispy Chicken Sushi and Butter Chicken with Burnt Garlic Jasmine Rice. The Virgin Strawberry Daiquiri presentation was stunning!",
+    favoriteDish: "Crispy Chicken Sushi",
+  },
+  {
+    id: "rev-3",
+    author: "Priya & Vikram Verma",
+    rating: 5,
+    timeAgo: "3 weeks ago",
+    text: "Beautiful multi-cuisine menu! So rare to find authentic Asian, Tandoori, and Continental under one roof. The Palak Patta Chat live on table was super crisp and delicious.",
+    favoriteDish: "Palak Patta Chat",
+  },
+  {
+    id: "rev-4",
+    author: "Siddharth Das",
+    rating: 5,
+    timeAgo: "A month ago",
+    text: "The bar counter and mocktail presentation are next level. Smoke bubble drinks, fresh ingredients, and polite servers. Highly recommend reserving a table in advance for weekend dinners.",
+    favoriteDish: "Fresh Breeze Mocktail",
+  }
+];

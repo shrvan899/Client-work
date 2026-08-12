@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #0D2B26;
+    color: #F3E9D2;
+  }
+  
+  h1, h2, h3, .font-serif-luxury {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Custom royal scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0D2B26;
+}
+::-webkit-scrollbar-thumb {
+  background: #163832;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+@keyframes goldShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFF5D6 0%, #F3E9D2 35%, #D4AF37 70%, #997517 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.22);
+}
+
+.royal-glass-card {
+  background: rgba(22, 56, 50, 0.92);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.royal-glass-card:hover {
+  border-color: rgba(212, 175, 55, 0.6);
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.15);
+}
+
+/* Maya Restaurant Signature Arch & Culinary Steam Animations */
+@keyframes pulseArchGlow {
+  0%, 100% {
+    opacity: 0.25;
+    filter: drop-shadow(0 0 15px rgba(212, 175, 55, 0.3));
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    filter: drop-shadow(0 0 35px rgba(242, 208, 107, 0.6));
+    transform: scale(1.015);
+  }
+}
+
+@keyframes floatParticle {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.6;
+  }
+  80% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-120px) rotate(180deg);
+    opacity: 0;
+  }
+}
+
+@keyframes slowGlowPulse {
+  0%, 100% {
+    opacity: 0.15;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(1.08);
+  }
+}
+
+.animate-arch-glow {
+  animation: pulseArchGlow 6s ease-in-out infinite;
+}
+
+.animate-float-particle-1 {
+  animation: floatParticle 8s ease-in-out infinite;
+}
+
+.animate-float-particle-2 {
+  animation: floatParticle 11s ease-in-out infinite 3s;
+}
+
+.animate-float-particle-3 {
+  animation: floatParticle 9s ease-in-out infinite 5s;
+}
+
+.animate-slow-glow {
+  animation: slowGlowPulse 8s ease-in-out infinite;
+}
+
+

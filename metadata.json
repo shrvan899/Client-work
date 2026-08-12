@@ -1,0 +1,6 @@
+{
+  "name": "Maya Multicuisine",
+  "description": "Dynamic high-performance restaurant website for Maya Multicuisine with video hero, interactive menu slider, table booking, and AI culinary concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
