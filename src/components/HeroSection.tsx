@@ -54,8 +54,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         </video>
 
         {/* Video Overlay Gradients matching warm illuminated arch tone */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0D2B26] via-[#0D2B26]/65 to-[#0D2B26]/85" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,#0D2B26_85%)]" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0D2B26] via-[#0D2B26]/65 to-[#0D2B26]/25" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_100%,#0D2B26_0%)]" />
       </div>
 
       {/* ---------------- HERO CENTRAL CONTENT CONTAINER ---------------- */}

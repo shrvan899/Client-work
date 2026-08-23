@@ -140,7 +140,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 285,
     description: "Crisp, batter-coated corn kernels tossed with freshly crushed black pepper and garlic.",
     category: "starters",
-    diet: "veg"
+    diet: "veg",
+    image: "https://res.cloudinary.com/llesntbe/image/upload/American_Corn_Salt___Pepper_202608231306.jpg"
   },
   {
     id: "stv-4",
@@ -148,7 +149,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 245,
     description: "Golden-fried, flaky pastry rolls stuffed with a savoury filling of julienned vegetables.",
     category: "starters",
-    diet: "veg"
+    diet: "veg",
+    image: "https://res.cloudinary.com/llesntbe/image/upload/Gemini_Generated_Image_52u70752u70752u7.png"
   },
   {
     id: "stv-5",
@@ -156,7 +158,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 310,
     description: "Batter-fried fresh button mushrooms tossed with garlic, curry leaves, and black pepper.",
     category: "starters",
-    diet: "veg"
+    diet: "veg",
+    image: "https://res.cloudinary.com/llesntbe/image/upload/v1787471138/Crispy_pepper_mushroom_202608231314.jpg"
   },
   {
     id: "stv-6",
@@ -164,7 +167,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 295,
     description: "Scooped potato barrels filled with spiced paneer and nuts, roasted golden in the tandoor.",
     category: "starters",
-    diet: "veg"
+    diet: "veg",
+    image: "https://res.cloudinary.com/llesntbe/image/upload/Gemini_Generated_Image_cefcgocefcgocefc.png"
   },
   {
     id: "stv-7",
@@ -180,7 +184,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 275,
     description: "Skewered, minced mixed vegetables seasoned with aromatic Indian spices and charcoal grilled.",
     category: "starters",
-    diet: "veg"
+    diet: "veg",
+    image: "https://res.cloudinary.com/llesntbe/image/upload/v1787471296/Veg_Seekh_Kebab_202608231318.jpg"
   },
   {
     id: "stv-9",
@@ -197,7 +202,8 @@ export const MENU_ITEMS: MenuItem[] = [
     description: "Tender broccoli florets in a luxurious cream-cheese marinade with truffle oil.",
     category: "starters",
     diet: "veg",
-    isChefSpecial: true
+    isChefSpecial: true,
+    image: "https://res.cloudinary.com/llesntbe/image/upload/Gemini_Generated_Image_r93hher93hher93h.png"
   },
   {
     id: "stv-11",
@@ -205,7 +211,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 275,
     description: "Pan-fried patties made from a smooth blend of spinach, green peas, and potatoes.",
     category: "starters",
-    diet: "veg"
+    diet: "veg",
+    image: "https://res.cloudinary.com/llesntbe/image/upload/v1787471543/Hara_Bhara_Kebab_202608231322.jpg"
   },
   {
     id: "stv-12",
@@ -213,7 +220,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 295,
     description: "Delicate, melt-in-your-mouth kebabs featuring sweet corn and a gooey cheese center.",
     category: "starters",
-    diet: "veg"
+    diet: "veg",
+    image: "https://res.cloudinary.com/llesntbe/image/upload/v1787471739/Corn_Cheese_Kabab_202608231325.jpg"
   },
   {
     id: "stv-13",
@@ -221,7 +229,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 295,
     description: "Ultra-fine, silky smooth minced mushroom patties designed to instantly dissolve on the palate.",
     category: "starters",
-    diet: "veg"
+    diet: "veg",
+    image: "https://res.cloudinary.com/llesntbe/image/upload/v1787471958/Gemini_Generated_Image_ehp65ehp65ehp65e.png"
   },
   {
     id: "stv-14",
@@ -229,7 +238,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 245,
     description: "Crispy fried potato fingers coated in a sticky, sweet, and mildly spicy honey glaze.",
     category: "starters",
-    diet: "veg"
+    diet: "veg",
+    image: "https://res.cloudinary.com/llesntbe/image/upload/Gemini_Generated_Image_mi8vubmi8vubmi8v.png"
   },
   {
     id: "stv-15",
@@ -237,7 +247,8 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 355,
     description: "Crispy lotus stem tossed in honey chilli sauce with garlic, sesame and spring onion.",
     category: "starters",
-    diet: "veg"
+    diet: "veg",
+    image: "https://res.cloudinary.com/llesntbe/image/upload/Gemini_Generated_Image_m6czamm6czamm6cz.png"
   },
   {
     id: "stv-16",
@@ -246,7 +257,8 @@ export const MENU_ITEMS: MenuItem[] = [
     description: "An elaborate grand sharing sampler featuring a selection of our finest tandoori starters.",
     category: "starters",
     diet: "veg",
-    isChefSpecial: true
+    isChefSpecial: true,
+    image: "https://res.cloudinary.com/llesntbe/image/upload/Gemini_Generated_Image_5sh0055sh0055sh0.png"
   },
 
   // --- SIGNATURE DISHES (Veg & Non-Veg) ---
